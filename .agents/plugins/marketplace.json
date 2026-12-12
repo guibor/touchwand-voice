@@ -1,0 +1,10 @@
+{
+  "name":"touchwand-voice",
+  "interface":{"displayName":"Touchwand Voice"},
+  "plugins":[{
+    "name":"touchwand",
+    "source":{"source":"local","path":"./plugins/touchwand"},
+    "policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},
+    "category":"Productivity"
+  }]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "touchwand",
+  "version": "0.1.0",
+  "description": "Check and control lights approved on your local Touchwand controller.",
+  "author": {"name":"Touchwand Voice contributors"},
+  "extensions": {"com.openai":{"interface":{
+    "displayName":"Touchwand Voice",
+    "shortDescription":"Control your lights locally",
+    "longDescription":"Ask which lights are on, switch approved lights and rooms, and dim compatible fixtures on your own home network.",
+    "developerName":"Touchwand Voice contributors",
+    "category":"Productivity",
+    "defaultPrompt":"Which lights are on?"
+  }}}
+}

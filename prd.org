@@ -1,0 +1,12 @@
+* Touchwand Voice
+- Share a standalone GitHub project for residents with their own LAN controllers.
+- Support local ChatGPT desktop voice through a Codex plugin and optional Siri
+  through an Apple Home bridge. Keep the two paths independently usable.
+- Require explicit approval of each light. Provide a read-only setup check,
+  room and individual commands, brightness and state verification.
+* Changed requirements
+- Replace the web demo sharing path with an installable local plugin. Each
+  household runs its own integration. No shared controller, account or website.
+* Next steps
+- With a consenting household, check the room mapping, phone pairing and spoken
+  command on one visible light. Verify the physical result and a restart.
